@@ -1,0 +1,75 @@
+{
+  "caso": 1,
+  "prompt": "v1",
+  "modelo_pedido": "comparacao",
+  "execucoes": [
+    {
+      "info": {
+        "modelo": "deepseek-ai/deepseek-v4.1-flash-1017-maas",
+        "tok_entrada": 718,
+        "tok_saida": 181,
+        "latencia_s": 1.8376178741455078,
+        "custo_usd": 0.0004326
+      },
+      "provedor": "gemini",
+      "custo_total_usd": 0.0004326,
+      "n_requisicoes": 1,
+      "erros_requisicao": [],
+      "receita": {
+        "data": null,
+        "medicamentos": [
+          {
+            "nome": "Losartana",
+            "dose": "50 mg",
+            "intervalo": "12/12 horas",
+            "duracao": "por 30 dias",
+            "observacoes": "1 comprimido de 12/12 horas por 30 dias",
+            "para_revisao": true,
+            "motivo_revisao": "Texto manuscrito"
+          },
+          {
+            "nome": "Paracetamol",
+            "dose": "750 mg",
+            "intervalo": "8/8 horas",
+            "duracao": "por 5 dias",
+            "observacoes": "1 comprimido de 8/8 horas por 5 dias",
+            "para_revisao": true,
+            "motivo_revisao": "Texto manuscrito"
+          }
+        ],
+        "para_revisao": true
+      }
+    }
+  ],
+  "esperado": {
+    "data": null,
+    "medicamentos": [
+      {
+        "nome": "Losartana",
+        "dose": "50 mg",
+        "intervalo": "12/12 horas",
+        "intervalo_horas": 12,
+        "duracao": "30 dias",
+        "duracao_dias": 30,
+        "observacoes": "",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      },
+      {
+        "nome": "Paracetamol",
+        "dose": "750 mg",
+        "intervalo": "8/8 horas",
+        "intervalo_horas": 8,
+        "duracao": "5 dias",
+        "duracao_dias": 5,
+        "observacoes": "",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      }
+    ],
+    "para_revisao": false
+  },
+  "nome": "legivel",
+  "arquivo": "receita_legivel.png",
+  "origem": "sintetico"
+}

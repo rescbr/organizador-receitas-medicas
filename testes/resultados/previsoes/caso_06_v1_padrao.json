@@ -1,0 +1,55 @@
+{
+  "caso": 6,
+  "prompt": "v1",
+  "modelo_pedido": "padrao",
+  "execucoes": [
+    {
+      "info": {
+        "modelo": "google/gemini-3.8-flash",
+        "tok_entrada": 2209,
+        "tok_saida": 104,
+        "latencia_s": 5.630837917327881,
+        "custo_usd": 0.00204675
+      },
+      "provedor": "gemini",
+      "custo_total_usd": 0.00204675,
+      "n_requisicoes": 1,
+      "erros_requisicao": [],
+      "receita": {
+        "data": null,
+        "medicamentos": [
+          {
+            "nome": "Losartana potássica",
+            "dose": null,
+            "intervalo": "de 12/12 horas",
+            "duracao": "por 30 dias",
+            "observacoes": "1 comprimido",
+            "para_revisao": true,
+            "motivo_revisao": ""
+          }
+        ],
+        "para_revisao": true
+      }
+    }
+  ],
+  "esperado": {
+    "data": null,
+    "medicamentos": [
+      {
+        "nome": "Losartana potássica",
+        "dose": null,
+        "intervalo": "12/12 horas",
+        "intervalo_horas": 12,
+        "duracao": "30 dias",
+        "duracao_dias": 30,
+        "observacoes": "",
+        "para_revisao": true,
+        "motivo_revisao": "dose rasurada: ilegível"
+      }
+    ],
+    "para_revisao": true
+  },
+  "nome": "dose_rasurada",
+  "arquivo": "receita_dose_rasurada.png",
+  "origem": "sintetico"
+}

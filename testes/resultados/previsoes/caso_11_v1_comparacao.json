@@ -1,0 +1,75 @@
+{
+  "caso": 11,
+  "prompt": "v1",
+  "modelo_pedido": "comparacao",
+  "execucoes": [
+    {
+      "info": {
+        "modelo": "deepseek-ai/deepseek-v4.1-flash-1017-maas",
+        "tok_entrada": 720,
+        "tok_saida": 185,
+        "latencia_s": 1.7809090614318848,
+        "custo_usd": 0.000438
+      },
+      "provedor": "gemini",
+      "custo_total_usd": 0.000438,
+      "n_requisicoes": 1,
+      "erros_requisicao": [],
+      "receita": {
+        "data": "2026-04-15",
+        "medicamentos": [
+          {
+            "nome": "Losartana potássica",
+            "dose": "50 mg",
+            "intervalo": "1x/dia",
+            "duracao": "por 90 dias",
+            "observacoes": "1 cp",
+            "para_revisao": false,
+            "motivo_revisao": "1 cp 1x/dia por 90 dias"
+          },
+          {
+            "nome": "Ibuprofeno",
+            "dose": "600 mg",
+            "intervalo": "8/8h",
+            "duracao": "por 7 dias",
+            "observacoes": "1 cp, após refeição",
+            "para_revisao": false,
+            "motivo_revisao": "1 cp 8/8h por 7 dias"
+          }
+        ],
+        "para_revisao": false
+      }
+    }
+  ],
+  "esperado": {
+    "data": "2026-04-15",
+    "medicamentos": [
+      {
+        "nome": "Losartana potássica",
+        "dose": "50 mg",
+        "intervalo": "1x/dia",
+        "intervalo_horas": 24,
+        "duracao": "90 dias",
+        "duracao_dias": 90,
+        "observacoes": "",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      },
+      {
+        "nome": "Ibuprofeno",
+        "dose": "600 mg",
+        "intervalo": "8/8h",
+        "intervalo_horas": 8,
+        "duracao": "7 dias",
+        "duracao_dias": 7,
+        "observacoes": "após refeição",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      }
+    ],
+    "para_revisao": false
+  },
+  "nome": "compartilha_b",
+  "arquivo": "receita_compartilha_b.png",
+  "origem": "sintetico"
+}

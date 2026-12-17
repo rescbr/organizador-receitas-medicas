@@ -1,0 +1,200 @@
+[
+  {
+    "id": 1,
+    "pergunta": "Qual a dose do Tylex na receita que também tem Lisador?",
+    "tipo": "literal",
+    "fontes": [
+      {
+        "documento": "receita_real_01.jpg",
+        "paginas": [
+          1
+        ]
+      }
+    ],
+    "figura": null,
+    "resposta": "30 mg (receita_real_01.jpg)"
+  },
+  {
+    "id": 2,
+    "pergunta": "Quantos comprimidos de Azitromicina vêm na receita?",
+    "tipo": "literal",
+    "fontes": [
+      {
+        "documento": "receita_real_02.jpg",
+        "paginas": [
+          1
+        ]
+      }
+    ],
+    "figura": null,
+    "resposta": "5 comprimidos (receita_real_02.jpg)"
+  },
+  {
+    "id": 3,
+    "pergunta": "Por quantos dias tomar Metformina 850 mg?",
+    "tipo": "literal",
+    "fontes": [
+      {
+        "documento": "receita_rasurada.png",
+        "paginas": [
+          1
+        ]
+      },
+      {
+        "documento": "receita_longa.png",
+        "paginas": [
+          1
+        ]
+      }
+    ],
+    "figura": null,
+    "resposta": "60 dias (receita_rasurada.png e receita_longa.png)"
+  },
+  {
+    "id": 4,
+    "pergunta": "Qual a dose do Ibuprofeno e de quantas em quantas horas tomar?",
+    "tipo": "literal",
+    "fontes": [
+      {
+        "documento": "receita_intervalo_abreviado.png",
+        "paginas": [
+          1
+        ]
+      },
+      {
+        "documento": "receita_compartilha_b.png",
+        "paginas": [
+          1
+        ]
+      }
+    ],
+    "figura": null,
+    "resposta": "600 mg de 8/8 horas (receita_intervalo_abreviado.png e receita_compartilha_b.png)"
+  },
+  {
+    "id": 5,
+    "pergunta": "Qual a data de emissão da receita que tem Claritromicina 500 mg?",
+    "tipo": "literal",
+    "fontes": [
+      {
+        "documento": "receita_com_data.png",
+        "paginas": [
+          1
+        ]
+      }
+    ],
+    "figura": null,
+    "resposta": "10/05/2026 (receita_com_data.png)"
+  },
+  {
+    "id": 6,
+    "pergunta": "Qual remédio para pressão foi receitado por 90 dias?",
+    "tipo": "parafrase",
+    "fontes": [
+      {
+        "documento": "receita_compartilha_b.png",
+        "paginas": [
+          1
+        ]
+      }
+    ],
+    "figura": null,
+    "resposta": "Losartana potássica 50 mg, 1x/dia (receita_compartilha_b.png)"
+  },
+  {
+    "id": 7,
+    "pergunta": "Qual antibiótico foi prescrito em julho de 2023?",
+    "tipo": "parafrase",
+    "fontes": [
+      {
+        "documento": "receita_real_02.jpg",
+        "paginas": [
+          1
+        ]
+      }
+    ],
+    "figura": null,
+    "resposta": "Azitromicina 500 mg por 5 dias (receita_real_02.jpg)"
+  },
+  {
+    "id": 8,
+    "pergunta": "Qual receita tem Tylenol 750 mg escrito à mão?",
+    "tipo": "parafrase",
+    "fontes": [
+      {
+        "documento": "receita_real_01.jpg",
+        "paginas": [
+          1
+        ]
+      }
+    ],
+    "figura": null,
+    "resposta": "A do hospital: Tylenol 750 mg está anotado à mão ao lado do item riscado (receita_real_01.jpg)"
+  },
+  {
+    "id": 9,
+    "pergunta": "Alguma receita tem remédio para alergia?",
+    "tipo": "parafrase",
+    "fontes": [
+      {
+        "documento": "receita_longa.png",
+        "paginas": [
+          1
+        ]
+      },
+      {
+        "documento": "receita_real_02.jpg",
+        "paginas": [
+          1
+        ]
+      }
+    ],
+    "figura": null,
+    "resposta": "Sim: Cetirizina 10 mg (receita_longa.png) e Fexofenadina 60 mg (receita_real_02.jpg)"
+  },
+  {
+    "id": 10,
+    "pergunta": "Qual receita tem o maior número de medicamentos?",
+    "tipo": "tabela",
+    "fontes": [
+      {
+        "documento": "receita_longa.png",
+        "paginas": [
+          1
+        ]
+      }
+    ],
+    "figura": null,
+    "resposta": "receita_longa.png, com 6 medicamentos"
+  },
+  {
+    "id": 11,
+    "pergunta": "Quantas vezes por dia tomar o remédio para colesterol da receita emitida em 02/03/2026?",
+    "tipo": "tabela",
+    "fontes": [
+      {
+        "documento": "receita_compartilha_a.png",
+        "paginas": [
+          1
+        ]
+      }
+    ],
+    "figura": null,
+    "resposta": "1 vez ao dia, à noite (atorvastatina 20 mg)"
+  },
+  {
+    "id": 12,
+    "pergunta": "Quantos medicamentos ficaram para revisão humana na receita de 6 medicamentos?",
+    "tipo": "tabela",
+    "fontes": [
+      {
+        "documento": "receita_longa.png",
+        "paginas": [
+          1
+        ]
+      }
+    ],
+    "figura": null,
+    "resposta": "1 (Omeprazol 20 mg, sem duração)"
+  }
+]

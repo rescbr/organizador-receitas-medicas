@@ -1,0 +1,36 @@
+# Dependências diretas, fixadas nas versões testadas (Python 3.10+).
+# Rodar sempre a partir da raiz: pip install -r requirements.txt
+
+# Núcleo: cliente do modelo, variáveis de ambiente e esquemas validados
+openai==3.49.0
+python-dotenv==1.2.4
+pydantic==2.14.3
+# Autenticação no Vertex AI pelo login do gcloud (Application Default Credentials)
+google-auth==2.62.2
+
+# Imagens, tabelas e PDFs
+pillow==13.0.0
+pandas==3.1.1
+numpy==2.5.4
+pymupdf==2.2
+
+# Encontro 3: interfaces em Gradio e Streamlit, PDFs e voz
+gradio==6.33.0
+gradio_client==2.7.2
+streamlit==1.68.0
+edge-tts==7.4.2
+
+# Encontro 4: RAG multimodal (índice vetorial, embeddings locais e busca léxica)
+chromadb==1.5.9
+fastembed==0.9.1
+rank-bm25==0.2.2
+
+# Opcionais: só para as demonstrações do professor no Encontro 4
+# (praticas/demo_langchain.py, demo_llamaindex.py, demo_pydantic_ai*.py).
+# Descomente a linha correspondente e rode de novo pip install -r requirements.txt.
+# langchain-core langchain-text-splitters langchain-chroma langchain-openai
+# llama-index-core llama-index-llms-openai-like
+# pydantic-ai-slim[openai]
+
+# Opcional: só para regenerar os prints (docs/gerar_prints.py); depois rode `playwright install chromium`
+# playwright==1.65.3

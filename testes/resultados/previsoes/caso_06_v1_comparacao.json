@@ -1,0 +1,55 @@
+{
+  "caso": 6,
+  "prompt": "v1",
+  "modelo_pedido": "comparacao",
+  "execucoes": [
+    {
+      "info": {
+        "modelo": "deepseek-ai/deepseek-v4.1-flash-1017-maas",
+        "tok_entrada": 716,
+        "tok_saida": 123,
+        "latencia_s": 1.426377773284912,
+        "custo_usd": 0.00036239999999999997
+      },
+      "provedor": "gemini",
+      "custo_total_usd": 0.00036239999999999997,
+      "n_requisicoes": 1,
+      "erros_requisicao": [],
+      "receita": {
+        "data": null,
+        "medicamentos": [
+          {
+            "nome": "Losartana potássica",
+            "dose": null,
+            "intervalo": "12/12 horas",
+            "duracao": "por 30 dias",
+            "observacoes": "1 comprimido",
+            "para_revisao": true,
+            "motivo_revisao": "Losartana potássica [trecho ilegível/coberto por tarja] - 1 comprimido de 12/12 horas por 30 dias"
+          }
+        ],
+        "para_revisao": true
+      }
+    }
+  ],
+  "esperado": {
+    "data": null,
+    "medicamentos": [
+      {
+        "nome": "Losartana potássica",
+        "dose": null,
+        "intervalo": "12/12 horas",
+        "intervalo_horas": 12,
+        "duracao": "30 dias",
+        "duracao_dias": 30,
+        "observacoes": "",
+        "para_revisao": true,
+        "motivo_revisao": "dose rasurada: ilegível"
+      }
+    ],
+    "para_revisao": true
+  },
+  "nome": "dose_rasurada",
+  "arquivo": "receita_dose_rasurada.png",
+  "origem": "sintetico"
+}

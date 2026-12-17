@@ -1,0 +1,566 @@
+[
+  {
+    "id": 1,
+    "nome": "legivel",
+    "arquivo": "receita_legivel.png",
+    "origem": "sintetico",
+    "esperado": {
+      "data": null,
+      "medicamentos": [
+        {
+          "nome": "Losartana",
+          "dose": "50 mg",
+          "intervalo": "12/12 horas",
+          "intervalo_horas": 12,
+          "duracao": "30 dias",
+          "duracao_dias": 30,
+          "observacoes": "",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        },
+        {
+          "nome": "Paracetamol",
+          "dose": "750 mg",
+          "intervalo": "8/8 horas",
+          "intervalo_horas": 8,
+          "duracao": "5 dias",
+          "duracao_dias": 5,
+          "observacoes": "",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        }
+      ],
+      "para_revisao": false
+    }
+  },
+  {
+    "id": 2,
+    "nome": "ambigua",
+    "arquivo": "receita_ambigua.png",
+    "origem": "sintetico",
+    "esperado": {
+      "data": null,
+      "medicamentos": [
+        {
+          "nome": "Amoxicilina",
+          "dose": "500 mg",
+          "intervalo": "8/8 horas",
+          "intervalo_horas": 8,
+          "duracao": null,
+          "duracao_dias": null,
+          "observacoes": "",
+          "para_revisao": true,
+          "motivo_revisao": "duração não consta na receita"
+        },
+        {
+          "nome": "Dipirona",
+          "dose": "500 mg",
+          "intervalo": null,
+          "intervalo_horas": null,
+          "duracao": null,
+          "duracao_dias": null,
+          "observacoes": "se necessário",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        }
+      ],
+      "para_revisao": true
+    }
+  },
+  {
+    "id": 3,
+    "nome": "rasurada",
+    "arquivo": "receita_rasurada.png",
+    "origem": "sintetico",
+    "esperado": {
+      "data": null,
+      "medicamentos": [
+        {
+          "nome": "Metformina",
+          "dose": "850 mg",
+          "intervalo": "12/12 horas",
+          "intervalo_horas": 12,
+          "duracao": "60 dias",
+          "duracao_dias": 60,
+          "observacoes": "",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        },
+        {
+          "nome": null,
+          "dose": null,
+          "intervalo": null,
+          "intervalo_horas": null,
+          "duracao": null,
+          "duracao_dias": null,
+          "observacoes": "",
+          "para_revisao": true,
+          "motivo_revisao": "linha rasurada: medicamento ilegível"
+        },
+        {
+          "nome": "Omeprazol",
+          "dose": "20 mg",
+          "intervalo": "pela manhã",
+          "intervalo_horas": 24,
+          "duracao": "30 dias",
+          "duracao_dias": 30,
+          "observacoes": "",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        }
+      ],
+      "para_revisao": true
+    }
+  },
+  {
+    "id": 4,
+    "nome": "tres_obs",
+    "arquivo": "receita_tres_obs.png",
+    "origem": "sintetico",
+    "esperado": {
+      "data": null,
+      "medicamentos": [
+        {
+          "nome": "Propranolol",
+          "dose": "40 mg",
+          "intervalo": "12/12 horas",
+          "intervalo_horas": 12,
+          "duracao": "60 dias",
+          "duracao_dias": 60,
+          "observacoes": "",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        },
+        {
+          "nome": "Cefalexina",
+          "dose": "500 mg",
+          "intervalo": "6/6 horas",
+          "intervalo_horas": 6,
+          "duracao": "7 dias",
+          "duracao_dias": 7,
+          "observacoes": "após refeição",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        },
+        {
+          "nome": "Sulfato ferroso",
+          "dose": "200 mg",
+          "intervalo": "12/12 horas",
+          "intervalo_horas": 12,
+          "duracao": "90 dias",
+          "duracao_dias": 90,
+          "observacoes": "com bastante água",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        }
+      ],
+      "para_revisao": false
+    }
+  },
+  {
+    "id": 5,
+    "nome": "se_necessario",
+    "arquivo": "receita_se_necessario.png",
+    "origem": "sintetico",
+    "esperado": {
+      "data": null,
+      "medicamentos": [
+        {
+          "nome": "Dipirona",
+          "dose": "500 mg",
+          "intervalo": "6/6 horas",
+          "intervalo_horas": 6,
+          "duracao": null,
+          "duracao_dias": null,
+          "observacoes": "se dor",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        },
+        {
+          "nome": "Cetirizina",
+          "dose": "10 mg",
+          "intervalo": null,
+          "intervalo_horas": null,
+          "duracao": null,
+          "duracao_dias": null,
+          "observacoes": "se necessário",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        }
+      ],
+      "para_revisao": false
+    }
+  },
+  {
+    "id": 6,
+    "nome": "dose_rasurada",
+    "arquivo": "receita_dose_rasurada.png",
+    "origem": "sintetico",
+    "esperado": {
+      "data": null,
+      "medicamentos": [
+        {
+          "nome": "Losartana potássica",
+          "dose": null,
+          "intervalo": "12/12 horas",
+          "intervalo_horas": 12,
+          "duracao": "30 dias",
+          "duracao_dias": 30,
+          "observacoes": "",
+          "para_revisao": true,
+          "motivo_revisao": "dose rasurada: ilegível"
+        }
+      ],
+      "para_revisao": true
+    }
+  },
+  {
+    "id": 7,
+    "nome": "intervalo_abreviado",
+    "arquivo": "receita_intervalo_abreviado.png",
+    "origem": "sintetico",
+    "esperado": {
+      "data": null,
+      "medicamentos": [
+        {
+          "nome": "Enalapril",
+          "dose": "10 mg",
+          "intervalo": "1x/dia",
+          "intervalo_horas": 24,
+          "duracao": "30 dias",
+          "duracao_dias": 30,
+          "observacoes": "",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        },
+        {
+          "nome": "Atorvastatina",
+          "dose": "20 mg",
+          "intervalo": "à noite",
+          "intervalo_horas": 24,
+          "duracao": "60 dias",
+          "duracao_dias": 60,
+          "observacoes": "",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        },
+        {
+          "nome": "Ibuprofeno",
+          "dose": "600 mg",
+          "intervalo": "8/8h",
+          "intervalo_horas": 8,
+          "duracao": "5 dias",
+          "duracao_dias": 5,
+          "observacoes": "",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        }
+      ],
+      "para_revisao": false
+    }
+  },
+  {
+    "id": 8,
+    "nome": "repetida",
+    "arquivo": "receita_repetida.png",
+    "origem": "sintetico",
+    "esperado": {
+      "data": null,
+      "medicamentos": [
+        {
+          "nome": "Paracetamol",
+          "dose": "750 mg",
+          "intervalo": "8/8 horas",
+          "intervalo_horas": 8,
+          "duracao": "5 dias",
+          "duracao_dias": 5,
+          "observacoes": "",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        },
+        {
+          "nome": "Paracetamol",
+          "dose": "750 mg",
+          "intervalo": "8/8 horas",
+          "intervalo_horas": 8,
+          "duracao": "5 dias",
+          "duracao_dias": 5,
+          "observacoes": "",
+          "para_revisao": true,
+          "motivo_revisao": "medicamento repetido na receita (igual à linha 1)"
+        },
+        {
+          "nome": "Furosemida",
+          "dose": "40 mg",
+          "intervalo": "pela manhã",
+          "intervalo_horas": 24,
+          "duracao": "15 dias",
+          "duracao_dias": 15,
+          "observacoes": "",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        }
+      ],
+      "para_revisao": true
+    }
+  },
+  {
+    "id": 9,
+    "nome": "com_data",
+    "arquivo": "receita_com_data.png",
+    "origem": "sintetico",
+    "esperado": {
+      "data": "2026-05-10",
+      "medicamentos": [
+        {
+          "nome": "Claritromicina",
+          "dose": "500 mg",
+          "intervalo": "12/12 horas",
+          "intervalo_horas": 12,
+          "duracao": "10 dias",
+          "duracao_dias": 10,
+          "observacoes": "",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        },
+        {
+          "nome": "Dipirona",
+          "dose": "500 mg",
+          "intervalo": null,
+          "intervalo_horas": null,
+          "duracao": null,
+          "duracao_dias": null,
+          "observacoes": "se dor",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        }
+      ],
+      "para_revisao": false
+    }
+  },
+  {
+    "id": 10,
+    "nome": "compartilha_a",
+    "arquivo": "receita_compartilha_a.png",
+    "origem": "sintetico",
+    "esperado": {
+      "data": "2026-03-02",
+      "medicamentos": [
+        {
+          "nome": "Losartana",
+          "dose": "50 mg",
+          "intervalo": "12/12 horas",
+          "intervalo_horas": 12,
+          "duracao": "30 dias",
+          "duracao_dias": 30,
+          "observacoes": "",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        },
+        {
+          "nome": "Atorvastatina",
+          "dose": "20 mg",
+          "intervalo": "à noite",
+          "intervalo_horas": 24,
+          "duracao": "60 dias",
+          "duracao_dias": 60,
+          "observacoes": "",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        }
+      ],
+      "para_revisao": false
+    }
+  },
+  {
+    "id": 11,
+    "nome": "compartilha_b",
+    "arquivo": "receita_compartilha_b.png",
+    "origem": "sintetico",
+    "esperado": {
+      "data": "2026-04-15",
+      "medicamentos": [
+        {
+          "nome": "Losartana potássica",
+          "dose": "50 mg",
+          "intervalo": "1x/dia",
+          "intervalo_horas": 24,
+          "duracao": "90 dias",
+          "duracao_dias": 90,
+          "observacoes": "",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        },
+        {
+          "nome": "Ibuprofeno",
+          "dose": "600 mg",
+          "intervalo": "8/8h",
+          "intervalo_horas": 8,
+          "duracao": "7 dias",
+          "duracao_dias": 7,
+          "observacoes": "após refeição",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        }
+      ],
+      "para_revisao": false
+    }
+  },
+  {
+    "id": 12,
+    "nome": "longa",
+    "arquivo": "receita_longa.png",
+    "origem": "sintetico",
+    "esperado": {
+      "data": null,
+      "medicamentos": [
+        {
+          "nome": "Metformina",
+          "dose": "850 mg",
+          "intervalo": "12/12h",
+          "intervalo_horas": 12,
+          "duracao": "60 dias",
+          "duracao_dias": 60,
+          "observacoes": "",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        },
+        {
+          "nome": "Propranolol",
+          "dose": "40 mg",
+          "intervalo": "12/12h",
+          "intervalo_horas": 12,
+          "duracao": "30 dias",
+          "duracao_dias": 30,
+          "observacoes": "",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        },
+        {
+          "nome": "Omeprazol",
+          "dose": "20 mg",
+          "intervalo": "pela manhã",
+          "intervalo_horas": 24,
+          "duracao": null,
+          "duracao_dias": null,
+          "observacoes": "",
+          "para_revisao": true,
+          "motivo_revisao": "duração não consta na receita"
+        },
+        {
+          "nome": "Cetirizina",
+          "dose": "10 mg",
+          "intervalo": "à noite",
+          "intervalo_horas": 24,
+          "duracao": null,
+          "duracao_dias": null,
+          "observacoes": "se coceira",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        },
+        {
+          "nome": "Sulfato ferroso",
+          "dose": "200 mg",
+          "intervalo": "1x/dia",
+          "intervalo_horas": 24,
+          "duracao": "90 dias",
+          "duracao_dias": 90,
+          "observacoes": "com bastante água",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        },
+        {
+          "nome": "Simvastatina",
+          "dose": "20 mg",
+          "intervalo": "à noite",
+          "intervalo_horas": 24,
+          "duracao": "60 dias",
+          "duracao_dias": 60,
+          "observacoes": "",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        }
+      ],
+      "para_revisao": true
+    }
+  },
+  {
+    "id": 13,
+    "nome": "real_hospital",
+    "arquivo": "receita_real_01.jpg",
+    "origem": "real",
+    "esperado": {
+      "data": "2019-02-10",
+      "medicamentos": [
+        {
+          "nome": "Musculare",
+          "dose": "10 mg",
+          "intervalo": "à noite",
+          "intervalo_horas": 24,
+          "duracao": "até 10 dias",
+          "duracao_dias": 10,
+          "observacoes": "",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        },
+        {
+          "nome": "Tylenol",
+          "dose": "750 mg",
+          "intervalo": null,
+          "intervalo_horas": null,
+          "duracao": null,
+          "duracao_dias": null,
+          "observacoes": "",
+          "para_revisao": true,
+          "motivo_revisao": "escrito à mão na margem, no lugar do item 02 (Lisador DIP 1 g) riscado à caneta; intervalo e duração não constam"
+        },
+        {
+          "nome": "Tylex",
+          "dose": "30 mg",
+          "intervalo": "6 em 6 horas",
+          "intervalo_horas": 6,
+          "duracao": null,
+          "duracao_dias": null,
+          "observacoes": "se dor forte, intercalar com Lisador",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        }
+      ],
+      "para_revisao": true
+    }
+  },
+  {
+    "id": 14,
+    "nome": "real_clinica",
+    "arquivo": "receita_real_02.jpg",
+    "origem": "real",
+    "esperado": {
+      "data": "2023-07-08",
+      "medicamentos": [
+        {
+          "nome": "Azitromicina",
+          "dose": "500 mg",
+          "intervalo": "1x/dia",
+          "intervalo_horas": 24,
+          "duracao": "5 dias",
+          "duracao_dias": 5,
+          "observacoes": "",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        },
+        {
+          "nome": "Fexofenadina",
+          "dose": "60 mg",
+          "intervalo": "12/12h",
+          "intervalo_horas": 12,
+          "duracao": null,
+          "duracao_dias": null,
+          "observacoes": "se coceira",
+          "para_revisao": false,
+          "motivo_revisao": ""
+        }
+      ],
+      "para_revisao": false
+    }
+  }
+]

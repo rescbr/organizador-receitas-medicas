@@ -1,0 +1,75 @@
+{
+  "caso": 14,
+  "prompt": "v1",
+  "modelo_pedido": "comparacao",
+  "execucoes": [
+    {
+      "info": {
+        "modelo": "deepseek-ai/deepseek-v4.1-flash-1017-maas",
+        "tok_entrada": 821,
+        "tok_saida": 238,
+        "latencia_s": 2.135434865951538,
+        "custo_usd": 0.0005319
+      },
+      "provedor": "gemini",
+      "custo_total_usd": 0.0005319,
+      "n_requisicoes": 1,
+      "erros_requisicao": [],
+      "receita": {
+        "data": "2023-07-08",
+        "medicamentos": [
+          {
+            "nome": "Azitromicina",
+            "dose": "500mg",
+            "intervalo": "1x/dia,",
+            "duracao": "durante 5 dias.",
+            "observacoes": "5cps Tomar 01 cp.",
+            "para_revisao": false,
+            "motivo_revisao": "Tomar 01 cp. 1x/dia, durante 5 dias."
+          },
+          {
+            "nome": "Fexofenadina",
+            "dose": "60mg",
+            "intervalo": "até de 12/12h,",
+            "duracao": null,
+            "observacoes": "01 caixa Tomar 01 cp se coceira.",
+            "para_revisao": true,
+            "motivo_revisao": "Tomar 01 cp até de 12/12h, se coceira."
+          }
+        ],
+        "para_revisao": true
+      }
+    }
+  ],
+  "esperado": {
+    "data": "2023-07-08",
+    "medicamentos": [
+      {
+        "nome": "Azitromicina",
+        "dose": "500 mg",
+        "intervalo": "1x/dia",
+        "intervalo_horas": 24,
+        "duracao": "5 dias",
+        "duracao_dias": 5,
+        "observacoes": "",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      },
+      {
+        "nome": "Fexofenadina",
+        "dose": "60 mg",
+        "intervalo": "12/12h",
+        "intervalo_horas": 12,
+        "duracao": null,
+        "duracao_dias": null,
+        "observacoes": "se coceira",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      }
+    ],
+    "para_revisao": false
+  },
+  "nome": "real_clinica",
+  "arquivo": "receita_real_02.jpg",
+  "origem": "real"
+}

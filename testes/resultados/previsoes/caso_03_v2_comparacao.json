@@ -1,0 +1,86 @@
+{
+  "caso": 3,
+  "prompt": "v2",
+  "modelo_pedido": "comparacao",
+  "execucoes": [
+    {
+      "info": {
+        "modelo": "deepseek-ai/deepseek-v4.1-flash-1017-maas",
+        "tok_entrada": 978,
+        "tok_saida": 156,
+        "latencia_s": 1.2997009754180908,
+        "custo_usd": 0.00048059999999999997
+      },
+      "provedor": "gemini",
+      "custo_total_usd": 0.00048059999999999997,
+      "n_requisicoes": 1,
+      "erros_requisicao": [],
+      "receita": {
+        "data": null,
+        "medicamentos": [
+          {
+            "nome": "Metformina",
+            "dose": "850 mg",
+            "intervalo": "de 12 em 12 horas",
+            "duracao": "por 60 dias",
+            "observacoes": "1 comprimido",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": "Omeprazol",
+            "dose": "20 mg",
+            "intervalo": "pela manhã",
+            "duracao": "por 30 dias",
+            "observacoes": "1 cápsula",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          }
+        ],
+        "para_revisao": false
+      }
+    }
+  ],
+  "esperado": {
+    "data": null,
+    "medicamentos": [
+      {
+        "nome": "Metformina",
+        "dose": "850 mg",
+        "intervalo": "12/12 horas",
+        "intervalo_horas": 12,
+        "duracao": "60 dias",
+        "duracao_dias": 60,
+        "observacoes": "",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      },
+      {
+        "nome": null,
+        "dose": null,
+        "intervalo": null,
+        "intervalo_horas": null,
+        "duracao": null,
+        "duracao_dias": null,
+        "observacoes": "",
+        "para_revisao": true,
+        "motivo_revisao": "linha rasurada: medicamento ilegível"
+      },
+      {
+        "nome": "Omeprazol",
+        "dose": "20 mg",
+        "intervalo": "pela manhã",
+        "intervalo_horas": 24,
+        "duracao": "30 dias",
+        "duracao_dias": 30,
+        "observacoes": "",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      }
+    ],
+    "para_revisao": true
+  },
+  "nome": "rasurada",
+  "arquivo": "receita_rasurada.png",
+  "origem": "sintetico"
+}

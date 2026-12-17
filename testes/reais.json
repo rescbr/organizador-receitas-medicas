@@ -1,0 +1,72 @@
+{
+  "descricao": "Casos reais censurados do acervo de receitas. O esperado foi transcrito à mão a partir das imagens (nada é extraído por modelo). A chave observa o mesmo formato do campo esperado de casos.json.",
+  "casos": [
+    {
+      "id": 13,
+      "nome": "real_hospital",
+      "arquivo": "receita_real_01.jpg",
+      "origem": "real",
+      "data": "2019-02-10",
+      "transcricao": [
+        "Data Receita: 10/02/2019",
+        "USO INTERNO",
+        "01- MUSCULARE 10 MG ------------------ 01 CX",
+        "TOMAR 01 CP VIA ORAL À NOITE POR ATÉ 10 DIAS",
+        "02- LISADOR DIP 1 GRAMA COMPRIMIDOS ---- 01 CARTELA   [item riscado à caneta]",
+        "TOMAR 01 CP VIA ORAL ATÉ DE 6 EM 6 HORAS SE DOR ATÉ MELHORA DA DOR",
+        "[à direita, à mão:] TYLENOL 750 mg",
+        "03- TYLEX 30 MG ------------------------ 01 CX",
+        "TOMAR 01 CP VIA ORAL DE 6 EM 6 HORAS SE DOR FORTE INTERCALAR COM LISADOR",
+        "ORIENTAÇÕES (retorno, contato, repouso) - não são medicamentos"
+      ],
+      "decisoes": [
+        "O item 02 (Lisador) está riscado à caneta: NÃO entra como medicamento ativo; fica só mencionado na observação do Tylex e no motivo de revisão do Tylenol.",
+        "O que está à mão na margem (Tylenol 750 mg) entra como medicamento próprio, com para_revisao = true: é uma alteração manuscrita e não traz intervalo nem duração.",
+        "A linha de orientações e o rodapé do hospital não viram medicamento nem dado pessoal; nome do paciente e do médico estão censurados e não foram transcritos."
+      ],
+      "esperado": {
+        "data": "2019-02-10",
+        "medicamentos": [
+          {"nome": "Musculare", "dose": "10 mg", "intervalo": "à noite", "intervalo_horas": 24,
+           "duracao": "até 10 dias", "duracao_dias": 10, "observacoes": "", "para_revisao": false, "motivo_revisao": ""},
+          {"nome": "Tylenol", "dose": "750 mg", "intervalo": null, "intervalo_horas": null,
+           "duracao": null, "duracao_dias": null, "observacoes": "", "para_revisao": true,
+           "motivo_revisao": "escrito à mão na margem, no lugar do item 02 (Lisador DIP 1 g) riscado à caneta; intervalo e duração não constam"},
+          {"nome": "Tylex", "dose": "30 mg", "intervalo": "6 em 6 horas", "intervalo_horas": 6,
+           "duracao": null, "duracao_dias": null, "observacoes": "se dor forte, intercalar com Lisador", "para_revisao": false, "motivo_revisao": ""}
+        ],
+        "para_revisao": true
+      }
+    },
+    {
+      "id": 14,
+      "nome": "real_clinica",
+      "arquivo": "receita_real_02.jpg",
+      "origem": "real",
+      "data": "2023-07-08",
+      "transcricao": [
+        "Receita Médica - 08/07/2023 18:42",
+        "Uso oral:",
+        "1. Azitromicina 500mg ------------------- 5cps",
+        "Tomar 01 cp, 1x/dia, durante 5 dias.",
+        "2. Fexofenadina 60mg ------------------- 01 caixa",
+        "Tomar 01 cp até de 12/12h, se coceira."
+      ],
+      "decisoes": [
+        "As faixas pretas cobrem nome do paciente e do médico: só os medicamentos foram transcritos.",
+        "'1x/dia' vira intervalo de 24 horas; 'até de 12/12h' vira 12 horas.",
+        "Fexofenadina é uso condicional ('se coceira') e sem duração: duração nula, sem revisão."
+      ],
+      "esperado": {
+        "data": "2023-07-08",
+        "medicamentos": [
+          {"nome": "Azitromicina", "dose": "500 mg", "intervalo": "1x/dia", "intervalo_horas": 24,
+           "duracao": "5 dias", "duracao_dias": 5, "observacoes": "", "para_revisao": false, "motivo_revisao": ""},
+          {"nome": "Fexofenadina", "dose": "60 mg", "intervalo": "12/12h", "intervalo_horas": 12,
+           "duracao": null, "duracao_dias": null, "observacoes": "se coceira", "para_revisao": false, "motivo_revisao": ""}
+        ],
+        "para_revisao": false
+      }
+    }
+  ]
+}

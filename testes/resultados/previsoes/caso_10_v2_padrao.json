@@ -1,0 +1,75 @@
+{
+  "caso": 10,
+  "prompt": "v2",
+  "modelo_pedido": "padrao",
+  "execucoes": [
+    {
+      "info": {
+        "modelo": "google/gemini-3.8-flash",
+        "tok_entrada": 2422,
+        "tok_saida": 186,
+        "latencia_s": 4.635631799697876,
+        "custo_usd": 0.002514
+      },
+      "provedor": "gemini",
+      "custo_total_usd": 0.002514,
+      "n_requisicoes": 1,
+      "erros_requisicao": [],
+      "receita": {
+        "data": "2026-03-02",
+        "medicamentos": [
+          {
+            "nome": "Losartana",
+            "dose": "50 mg",
+            "intervalo": "de 12 em 12 horas",
+            "duracao": "por 30 dias",
+            "observacoes": "1 comprimido",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": "Atorvastatina",
+            "dose": "20 mg",
+            "intervalo": "à noite",
+            "duracao": "por 60 dias",
+            "observacoes": "1 comprimido",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          }
+        ],
+        "para_revisao": false
+      }
+    }
+  ],
+  "esperado": {
+    "data": "2026-03-02",
+    "medicamentos": [
+      {
+        "nome": "Losartana",
+        "dose": "50 mg",
+        "intervalo": "12/12 horas",
+        "intervalo_horas": 12,
+        "duracao": "30 dias",
+        "duracao_dias": 30,
+        "observacoes": "",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      },
+      {
+        "nome": "Atorvastatina",
+        "dose": "20 mg",
+        "intervalo": "à noite",
+        "intervalo_horas": 24,
+        "duracao": "60 dias",
+        "duracao_dias": 60,
+        "observacoes": "",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      }
+    ],
+    "para_revisao": false
+  },
+  "nome": "compartilha_a",
+  "arquivo": "receita_compartilha_a.png",
+  "origem": "sintetico"
+}

@@ -1,0 +1,75 @@
+{
+  "caso": 14,
+  "prompt": "v2",
+  "modelo_pedido": "comparacao",
+  "execucoes": [
+    {
+      "info": {
+        "modelo": "deepseek-ai/deepseek-v4.1-flash-1017-maas",
+        "tok_entrada": 1357,
+        "tok_saida": 232,
+        "latencia_s": 2.177020788192749,
+        "custo_usd": 0.0006855
+      },
+      "provedor": "gemini",
+      "custo_total_usd": 0.0028091999999999995,
+      "n_requisicoes": 2,
+      "erros_requisicao": [],
+      "receita": {
+        "data": "2023-07-08",
+        "medicamentos": [
+          {
+            "nome": "Azitromicina",
+            "dose": "500mg",
+            "intervalo": "1x/dia",
+            "duracao": "durante 5 dias",
+            "observacoes": "Tomar 01 cp; 5cps",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": "Fexofenadina",
+            "dose": "60mg",
+            "intervalo": "de 12 em 12 horas",
+            "duracao": null,
+            "observacoes": "Tomar 01 cp; se coceira; 01 caixa",
+            "para_revisao": true,
+            "motivo_revisao": "Posologia manuscrita: \"Tomar 01 cp até de 12/12h, se coceira.\" — trecho \"até\" antes de \"de 12/12h\" é ambíguo e a duração não consta."
+          }
+        ],
+        "para_revisao": true
+      }
+    }
+  ],
+  "esperado": {
+    "data": "2023-07-08",
+    "medicamentos": [
+      {
+        "nome": "Azitromicina",
+        "dose": "500 mg",
+        "intervalo": "1x/dia",
+        "intervalo_horas": 24,
+        "duracao": "5 dias",
+        "duracao_dias": 5,
+        "observacoes": "",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      },
+      {
+        "nome": "Fexofenadina",
+        "dose": "60 mg",
+        "intervalo": "12/12h",
+        "intervalo_horas": 12,
+        "duracao": null,
+        "duracao_dias": null,
+        "observacoes": "se coceira",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      }
+    ],
+    "para_revisao": false
+  },
+  "nome": "real_clinica",
+  "arquivo": "receita_real_02.jpg",
+  "origem": "real"
+}

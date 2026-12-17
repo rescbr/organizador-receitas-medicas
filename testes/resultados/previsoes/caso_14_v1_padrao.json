@@ -1,0 +1,75 @@
+{
+  "caso": 14,
+  "prompt": "v1",
+  "modelo_pedido": "padrao",
+  "execucoes": [
+    {
+      "info": {
+        "modelo": "google/gemini-3.8-flash",
+        "tok_entrada": 2163,
+        "tok_saida": 250,
+        "latencia_s": 8.471642017364502,
+        "custo_usd": 0.00255975
+      },
+      "provedor": "gemini",
+      "custo_total_usd": 0.00255975,
+      "n_requisicoes": 1,
+      "erros_requisicao": [],
+      "receita": {
+        "data": "2023-07-08",
+        "medicamentos": [
+          {
+            "nome": "Azitromicina",
+            "dose": "500mg",
+            "intervalo": "1x/dia",
+            "duracao": "durante 5 dias",
+            "observacoes": "Uso oral. Tomar 01 cp. Quantidade: 5cps",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": "Fexofenadina",
+            "dose": "60mg",
+            "intervalo": "até de 12/12h",
+            "duracao": null,
+            "observacoes": "Uso oral. Tomar 01 cp, se coceira. Quantidade: 01 caixa",
+            "para_revisao": true,
+            "motivo_revisao": "Tomar 01 cp até de 12/12h, se coceira."
+          }
+        ],
+        "para_revisao": true
+      }
+    }
+  ],
+  "esperado": {
+    "data": "2023-07-08",
+    "medicamentos": [
+      {
+        "nome": "Azitromicina",
+        "dose": "500 mg",
+        "intervalo": "1x/dia",
+        "intervalo_horas": 24,
+        "duracao": "5 dias",
+        "duracao_dias": 5,
+        "observacoes": "",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      },
+      {
+        "nome": "Fexofenadina",
+        "dose": "60 mg",
+        "intervalo": "12/12h",
+        "intervalo_horas": 12,
+        "duracao": null,
+        "duracao_dias": null,
+        "observacoes": "se coceira",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      }
+    ],
+    "para_revisao": false
+  },
+  "nome": "real_clinica",
+  "arquivo": "receita_real_02.jpg",
+  "origem": "real"
+}

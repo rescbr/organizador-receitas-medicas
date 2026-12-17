@@ -1,0 +1,75 @@
+{
+  "caso": 5,
+  "prompt": "v2",
+  "modelo_pedido": "comparacao",
+  "execucoes": [
+    {
+      "info": {
+        "modelo": "deepseek-ai/deepseek-v4.1-flash-1017-maas",
+        "tok_entrada": 976,
+        "tok_saida": 200,
+        "latencia_s": 1.735957145690918,
+        "custo_usd": 0.0005327999999999999
+      },
+      "provedor": "gemini",
+      "custo_total_usd": 0.0005327999999999999,
+      "n_requisicoes": 1,
+      "erros_requisicao": [],
+      "receita": {
+        "data": null,
+        "medicamentos": [
+          {
+            "nome": "Dipirona",
+            "dose": "500 mg",
+            "intervalo": "de 6 em 6 horas",
+            "duracao": null,
+            "observacoes": "1 comprimido; se dor",
+            "para_revisao": true,
+            "motivo_revisao": "\"1 comprimido de 6/6 horas, se dor\" — intervalo escrito de forma abreviada e posologia condicional; não há duração"
+          },
+          {
+            "nome": "Cetirizina",
+            "dose": "10 mg",
+            "intervalo": null,
+            "duracao": null,
+            "observacoes": "1 comprimido; se necessário",
+            "para_revisao": true,
+            "motivo_revisao": "\"1 comprimido se necessário\" — não constam intervalo nem duração"
+          }
+        ],
+        "para_revisao": true
+      }
+    }
+  ],
+  "esperado": {
+    "data": null,
+    "medicamentos": [
+      {
+        "nome": "Dipirona",
+        "dose": "500 mg",
+        "intervalo": "6/6 horas",
+        "intervalo_horas": 6,
+        "duracao": null,
+        "duracao_dias": null,
+        "observacoes": "se dor",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      },
+      {
+        "nome": "Cetirizina",
+        "dose": "10 mg",
+        "intervalo": null,
+        "intervalo_horas": null,
+        "duracao": null,
+        "duracao_dias": null,
+        "observacoes": "se necessário",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      }
+    ],
+    "para_revisao": false
+  },
+  "nome": "se_necessario",
+  "arquivo": "receita_se_necessario.png",
+  "origem": "sintetico"
+}

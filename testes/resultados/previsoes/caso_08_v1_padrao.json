@@ -1,0 +1,95 @@
+{
+  "caso": 8,
+  "prompt": "v1",
+  "modelo_pedido": "padrao",
+  "execucoes": [
+    {
+      "info": {
+        "modelo": "google/gemini-3.8-flash",
+        "tok_entrada": 2163,
+        "tok_saida": 146,
+        "latencia_s": 5.218096017837524,
+        "custo_usd": 0.00216975
+      },
+      "provedor": "gemini",
+      "custo_total_usd": 0.00216975,
+      "n_requisicoes": 1,
+      "erros_requisicao": [],
+      "receita": {
+        "data": null,
+        "medicamentos": [
+          {
+            "nome": "Paracetamol",
+            "dose": "750 mg",
+            "intervalo": "de 8/8 horas",
+            "duracao": "por 5 dias",
+            "observacoes": "1 comprimido",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": "Paracetamol",
+            "dose": "750 mg",
+            "intervalo": "de 8/8 horas",
+            "duracao": "por 5 dias",
+            "observacoes": "1 comprimido",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": "Furosemida",
+            "dose": "40 mg",
+            "intervalo": "pela manhã",
+            "duracao": "por 15 dias",
+            "observacoes": "1 comprimido",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          }
+        ],
+        "para_revisao": false
+      }
+    }
+  ],
+  "esperado": {
+    "data": null,
+    "medicamentos": [
+      {
+        "nome": "Paracetamol",
+        "dose": "750 mg",
+        "intervalo": "8/8 horas",
+        "intervalo_horas": 8,
+        "duracao": "5 dias",
+        "duracao_dias": 5,
+        "observacoes": "",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      },
+      {
+        "nome": "Paracetamol",
+        "dose": "750 mg",
+        "intervalo": "8/8 horas",
+        "intervalo_horas": 8,
+        "duracao": "5 dias",
+        "duracao_dias": 5,
+        "observacoes": "",
+        "para_revisao": true,
+        "motivo_revisao": "medicamento repetido na receita (igual à linha 1)"
+      },
+      {
+        "nome": "Furosemida",
+        "dose": "40 mg",
+        "intervalo": "pela manhã",
+        "intervalo_horas": 24,
+        "duracao": "15 dias",
+        "duracao_dias": 15,
+        "observacoes": "",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      }
+    ],
+    "para_revisao": true
+  },
+  "nome": "repetida",
+  "arquivo": "receita_repetida.png",
+  "origem": "sintetico"
+}

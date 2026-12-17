@@ -1,0 +1,30 @@
+# Segredos: nunca no repositório
+.env
+
+# Ambiente virtual e cache do Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Saídas geradas e dados privados
+logs/
+dados/privados/
+dados/saidas/
+dados/indice/
+dados/meus_documentos/
+.modelos/
+.gradio/
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+
+# Materiais da atividade que não vão para o repositório
+tarefa*.html
+trabalhofinal.html
+*.zip
+
+# Exemplo com cupom real: sai até conferir que não há dados de terceiros
+dados/cupomfiscal.jpg

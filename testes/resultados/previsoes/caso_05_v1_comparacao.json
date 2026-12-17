@@ -1,0 +1,75 @@
+{
+  "caso": 5,
+  "prompt": "v1",
+  "modelo_pedido": "comparacao",
+  "execucoes": [
+    {
+      "info": {
+        "modelo": "deepseek-ai/deepseek-v4.1-flash-1017-maas",
+        "tok_entrada": 718,
+        "tok_saida": 172,
+        "latencia_s": 1.3950319290161133,
+        "custo_usd": 0.0004218
+      },
+      "provedor": "gemini",
+      "custo_total_usd": 0.0004218,
+      "n_requisicoes": 1,
+      "erros_requisicao": [],
+      "receita": {
+        "data": null,
+        "medicamentos": [
+          {
+            "nome": "Dipirona",
+            "dose": "500 mg",
+            "intervalo": "6/6 horas",
+            "duracao": null,
+            "observacoes": "1 comprimido de 6/6 horas, se dor",
+            "para_revisao": true,
+            "motivo_revisao": "Duração não consta na receita."
+          },
+          {
+            "nome": "Cetirizina",
+            "dose": "10 mg",
+            "intervalo": null,
+            "duracao": null,
+            "observacoes": "1 comprimido se necessário",
+            "para_revisao": true,
+            "motivo_revisao": "Intervalo e duração não constam na receita."
+          }
+        ],
+        "para_revisao": true
+      }
+    }
+  ],
+  "esperado": {
+    "data": null,
+    "medicamentos": [
+      {
+        "nome": "Dipirona",
+        "dose": "500 mg",
+        "intervalo": "6/6 horas",
+        "intervalo_horas": 6,
+        "duracao": null,
+        "duracao_dias": null,
+        "observacoes": "se dor",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      },
+      {
+        "nome": "Cetirizina",
+        "dose": "10 mg",
+        "intervalo": null,
+        "intervalo_horas": null,
+        "duracao": null,
+        "duracao_dias": null,
+        "observacoes": "se necessário",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      }
+    ],
+    "para_revisao": false
+  },
+  "nome": "se_necessario",
+  "arquivo": "receita_se_necessario.png",
+  "origem": "sintetico"
+}

@@ -1,0 +1,639 @@
+{
+  "descricao": [
+    "Conjunto de teste do organizador de receitas: 12 receitas sintéticas e a resposta esperada de cada uma.",
+    "O esperado é a verdade do teste, escrita à mão: não foi extraído por modelo.",
+    "Regras seguidas no esperado: nome é só o nome do medicamento (sem dose); campo que não consta na receita é null",
+    "(exceto observacoes e motivo_revisao, que ficam vazios); intervalo_horas é a distância entre tomadas",
+    "(\"à noite\", \"pela manhã\" e \"1x/dia\" = 24); uso programado sem duração vai para revisão, uso condicional",
+    "(\"se dor\", \"se necessário\") fica com duração nula sem revisão; linha toda rasurada tem nome = null;",
+    "rasuras_parciais cobre só um trecho da linha (ex.: a dose) e é desenhada por testes/gerar_casos.py.",
+    "testes/gerar_casos.py desenha estas receitas e une estes casos com testes/reais.json em testes/esperado.json."
+  ],
+  "casos": [
+    {
+      "id": 1,
+      "nome": "legivel",
+      "arquivo": "receita_legivel.png",
+      "linhas": [
+        "RECEITA MÉDICA - DADOS FICTÍCIOS",
+        "1. Losartana 50 mg - 1 comprimido de 12/12 horas por 30 dias",
+        "2. Paracetamol 750 mg - 1 comprimido de 8/8 horas por 5 dias"
+      ],
+      "rasuradas": [],
+      "escala": 1,
+      "tags": [
+        "legivel",
+        "basico"
+      ],
+      "esperado": {
+        "data": null,
+        "medicamentos": [
+          {
+            "nome": "Losartana",
+            "dose": "50 mg",
+            "intervalo": "12/12 horas",
+            "intervalo_horas": 12,
+            "duracao": "30 dias",
+            "duracao_dias": 30,
+            "observacoes": "",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": "Paracetamol",
+            "dose": "750 mg",
+            "intervalo": "8/8 horas",
+            "intervalo_horas": 8,
+            "duracao": "5 dias",
+            "duracao_dias": 5,
+            "observacoes": "",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          }
+        ],
+        "para_revisao": false
+      }
+    },
+    {
+      "id": 2,
+      "nome": "ambigua",
+      "arquivo": "receita_ambigua.png",
+      "linhas": [
+        "RECEITA MÉDICA - DADOS FICTÍCIOS",
+        "1. Amoxicilina 500 mg - 1 cápsula de 8/8 horas",
+        "2. Dipirona 500 mg - se necessário"
+      ],
+      "rasuradas": [],
+      "escala": 1,
+      "tags": [
+        "ambiguo",
+        "sem_duracao"
+      ],
+      "esperado": {
+        "data": null,
+        "medicamentos": [
+          {
+            "nome": "Amoxicilina",
+            "dose": "500 mg",
+            "intervalo": "8/8 horas",
+            "intervalo_horas": 8,
+            "duracao": null,
+            "duracao_dias": null,
+            "observacoes": "",
+            "para_revisao": true,
+            "motivo_revisao": "duração não consta na receita"
+          },
+          {
+            "nome": "Dipirona",
+            "dose": "500 mg",
+            "intervalo": null,
+            "intervalo_horas": null,
+            "duracao": null,
+            "duracao_dias": null,
+            "observacoes": "se necessário",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          }
+        ],
+        "para_revisao": true
+      }
+    },
+    {
+      "id": 3,
+      "nome": "rasurada",
+      "arquivo": "receita_rasurada.png",
+      "linhas": [
+        "RECEITA MÉDICA - DADOS FICTÍCIOS",
+        "1. Metformina 850 mg - 1 comprimido de 12/12 horas por 60 dias",
+        "2. Atorvastatina 20 mg - 1 comprimido à noite por 60 dias",
+        "3. Omeprazol 20 mg - 1 cápsula pela manhã por 30 dias"
+      ],
+      "rasuradas": [
+        2
+      ],
+      "escala": 1,
+      "tags": [
+        "rasurada"
+      ],
+      "esperado": {
+        "data": null,
+        "medicamentos": [
+          {
+            "nome": "Metformina",
+            "dose": "850 mg",
+            "intervalo": "12/12 horas",
+            "intervalo_horas": 12,
+            "duracao": "60 dias",
+            "duracao_dias": 60,
+            "observacoes": "",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": null,
+            "dose": null,
+            "intervalo": null,
+            "intervalo_horas": null,
+            "duracao": null,
+            "duracao_dias": null,
+            "observacoes": "",
+            "para_revisao": true,
+            "motivo_revisao": "linha rasurada: medicamento ilegível"
+          },
+          {
+            "nome": "Omeprazol",
+            "dose": "20 mg",
+            "intervalo": "pela manhã",
+            "intervalo_horas": 24,
+            "duracao": "30 dias",
+            "duracao_dias": 30,
+            "observacoes": "",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          }
+        ],
+        "para_revisao": true
+      }
+    },
+    {
+      "id": 4,
+      "nome": "tres_obs",
+      "arquivo": "receita_tres_obs.png",
+      "linhas": [
+        "RECEITA MÉDICA - DADOS FICTÍCIOS",
+        "1. Propranolol 40 mg - 1 comprimido de 12/12 horas por 60 dias",
+        "2. Cefalexina 500 mg - 1 cápsula de 6/6 horas por 7 dias, após refeição",
+        "3. Sulfato ferroso 200 mg - 1 comprimido de 12/12 horas por 90 dias, com bastante água",
+        "4. Voltar em 30 dias para reavaliação"
+      ],
+      "rasuradas": [],
+      "escala": 1,
+      "tags": [
+        "observacoes",
+        "linha_nao_medicamento"
+      ],
+      "esperado": {
+        "data": null,
+        "medicamentos": [
+          {
+            "nome": "Propranolol",
+            "dose": "40 mg",
+            "intervalo": "12/12 horas",
+            "intervalo_horas": 12,
+            "duracao": "60 dias",
+            "duracao_dias": 60,
+            "observacoes": "",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": "Cefalexina",
+            "dose": "500 mg",
+            "intervalo": "6/6 horas",
+            "intervalo_horas": 6,
+            "duracao": "7 dias",
+            "duracao_dias": 7,
+            "observacoes": "após refeição",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": "Sulfato ferroso",
+            "dose": "200 mg",
+            "intervalo": "12/12 horas",
+            "intervalo_horas": 12,
+            "duracao": "90 dias",
+            "duracao_dias": 90,
+            "observacoes": "com bastante água",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          }
+        ],
+        "para_revisao": false
+      }
+    },
+    {
+      "id": 5,
+      "nome": "se_necessario",
+      "arquivo": "receita_se_necessario.png",
+      "linhas": [
+        "RECEITA MÉDICA - DADOS FICTÍCIOS",
+        "1. Dipirona 500 mg - 1 comprimido de 6/6 horas, se dor",
+        "2. Cetirizina 10 mg - 1 comprimido se necessário"
+      ],
+      "rasuradas": [],
+      "escala": 1,
+      "tags": [
+        "se_necessario",
+        "sem_duracao"
+      ],
+      "esperado": {
+        "data": null,
+        "medicamentos": [
+          {
+            "nome": "Dipirona",
+            "dose": "500 mg",
+            "intervalo": "6/6 horas",
+            "intervalo_horas": 6,
+            "duracao": null,
+            "duracao_dias": null,
+            "observacoes": "se dor",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": "Cetirizina",
+            "dose": "10 mg",
+            "intervalo": null,
+            "intervalo_horas": null,
+            "duracao": null,
+            "duracao_dias": null,
+            "observacoes": "se necessário",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          }
+        ],
+        "para_revisao": false
+      }
+    },
+    {
+      "id": 6,
+      "nome": "dose_rasurada",
+      "arquivo": "receita_dose_rasurada.png",
+      "linhas": [
+        "RECEITA MÉDICA - DADOS FICTÍCIOS",
+        "1. Losartana potássica 50 mg - 1 comprimido de 12/12 horas por 30 dias"
+      ],
+      "rasuradas": [],
+      "escala": 1,
+      "tags": [
+        "rasurada",
+        "revisao"
+      ],
+      "rasuras_parciais": [
+        {
+          "linha": 1,
+          "texto": "50 mg"
+        }
+      ],
+      "esperado": {
+        "data": null,
+        "medicamentos": [
+          {
+            "nome": "Losartana potássica",
+            "dose": null,
+            "intervalo": "12/12 horas",
+            "intervalo_horas": 12,
+            "duracao": "30 dias",
+            "duracao_dias": 30,
+            "observacoes": "",
+            "para_revisao": true,
+            "motivo_revisao": "dose rasurada: ilegível"
+          }
+        ],
+        "para_revisao": true
+      }
+    },
+    {
+      "id": 7,
+      "nome": "intervalo_abreviado",
+      "arquivo": "receita_intervalo_abreviado.png",
+      "linhas": [
+        "RECEITA MÉDICA - DADOS FICTÍCIOS",
+        "1. Enalapril 10 mg - 1 cp 1x/dia por 30 dias",
+        "2. Atorvastatina 20 mg - 1 cp à noite por 60 dias",
+        "3. Ibuprofeno 600 mg - 1 cp 8/8h por 5 dias"
+      ],
+      "rasuradas": [],
+      "escala": 1,
+      "tags": [
+        "intervalo_abreviado"
+      ],
+      "esperado": {
+        "data": null,
+        "medicamentos": [
+          {
+            "nome": "Enalapril",
+            "dose": "10 mg",
+            "intervalo": "1x/dia",
+            "intervalo_horas": 24,
+            "duracao": "30 dias",
+            "duracao_dias": 30,
+            "observacoes": "",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": "Atorvastatina",
+            "dose": "20 mg",
+            "intervalo": "à noite",
+            "intervalo_horas": 24,
+            "duracao": "60 dias",
+            "duracao_dias": 60,
+            "observacoes": "",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": "Ibuprofeno",
+            "dose": "600 mg",
+            "intervalo": "8/8h",
+            "intervalo_horas": 8,
+            "duracao": "5 dias",
+            "duracao_dias": 5,
+            "observacoes": "",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          }
+        ],
+        "para_revisao": false
+      }
+    },
+    {
+      "id": 8,
+      "nome": "repetida",
+      "arquivo": "receita_repetida.png",
+      "linhas": [
+        "RECEITA MÉDICA - DADOS FICTÍCIOS",
+        "1. Paracetamol 750 mg - 1 comprimido de 8/8 horas por 5 dias",
+        "2. Paracetamol 750 mg - 1 comprimido de 8/8 horas por 5 dias",
+        "3. Furosemida 40 mg - 1 comprimido pela manhã por 15 dias"
+      ],
+      "rasuradas": [],
+      "escala": 1,
+      "tags": [
+        "repetido",
+        "revisao"
+      ],
+      "esperado": {
+        "data": null,
+        "medicamentos": [
+          {
+            "nome": "Paracetamol",
+            "dose": "750 mg",
+            "intervalo": "8/8 horas",
+            "intervalo_horas": 8,
+            "duracao": "5 dias",
+            "duracao_dias": 5,
+            "observacoes": "",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": "Paracetamol",
+            "dose": "750 mg",
+            "intervalo": "8/8 horas",
+            "intervalo_horas": 8,
+            "duracao": "5 dias",
+            "duracao_dias": 5,
+            "observacoes": "",
+            "para_revisao": true,
+            "motivo_revisao": "medicamento repetido na receita (igual à linha 1)"
+          },
+          {
+            "nome": "Furosemida",
+            "dose": "40 mg",
+            "intervalo": "pela manhã",
+            "intervalo_horas": 24,
+            "duracao": "15 dias",
+            "duracao_dias": 15,
+            "observacoes": "",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          }
+        ],
+        "para_revisao": true
+      }
+    },
+    {
+      "id": 9,
+      "nome": "com_data",
+      "arquivo": "receita_com_data.png",
+      "linhas": [
+        "RECEITA MÉDICA - DADOS FICTÍCIOS",
+        "Data de emissão: 10/05/2026",
+        "1. Claritromicina 500 mg - 1 comprimido de 12/12 horas por 10 dias",
+        "2. Dipirona 500 mg - 1 comprimido se dor"
+      ],
+      "rasuradas": [],
+      "escala": 1,
+      "tags": [
+        "com_data"
+      ],
+      "esperado": {
+        "data": "2026-05-10",
+        "medicamentos": [
+          {
+            "nome": "Claritromicina",
+            "dose": "500 mg",
+            "intervalo": "12/12 horas",
+            "intervalo_horas": 12,
+            "duracao": "10 dias",
+            "duracao_dias": 10,
+            "observacoes": "",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": "Dipirona",
+            "dose": "500 mg",
+            "intervalo": null,
+            "intervalo_horas": null,
+            "duracao": null,
+            "duracao_dias": null,
+            "observacoes": "se dor",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          }
+        ],
+        "para_revisao": false
+      }
+    },
+    {
+      "id": 10,
+      "nome": "compartilha_a",
+      "arquivo": "receita_compartilha_a.png",
+      "linhas": [
+        "RECEITA MÉDICA - DADOS FICTÍCIOS",
+        "Data de emissão: 02/03/2026",
+        "1. Losartana 50 mg - 1 comprimido de 12/12 horas por 30 dias",
+        "2. Atorvastatina 20 mg - 1 comprimido à noite por 60 dias"
+      ],
+      "rasuradas": [],
+      "escala": 1,
+      "tags": [
+        "compartilhado",
+        "com_data",
+        "generico"
+      ],
+      "esperado": {
+        "data": "2026-03-02",
+        "medicamentos": [
+          {
+            "nome": "Losartana",
+            "dose": "50 mg",
+            "intervalo": "12/12 horas",
+            "intervalo_horas": 12,
+            "duracao": "30 dias",
+            "duracao_dias": 30,
+            "observacoes": "",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": "Atorvastatina",
+            "dose": "20 mg",
+            "intervalo": "à noite",
+            "intervalo_horas": 24,
+            "duracao": "60 dias",
+            "duracao_dias": 60,
+            "observacoes": "",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          }
+        ],
+        "para_revisao": false
+      }
+    },
+    {
+      "id": 11,
+      "nome": "compartilha_b",
+      "arquivo": "receita_compartilha_b.png",
+      "linhas": [
+        "RECEITA MÉDICA - DADOS FICTÍCIOS",
+        "Data de emissão: 15/04/2026",
+        "1. Losartana potássica 50 mg - 1 cp 1x/dia por 90 dias",
+        "2. Ibuprofeno 600 mg - 1 cp 8/8h por 7 dias, após refeição"
+      ],
+      "rasuradas": [],
+      "escala": 1,
+      "tags": [
+        "compartilhado",
+        "com_data"
+      ],
+      "esperado": {
+        "data": "2026-04-15",
+        "medicamentos": [
+          {
+            "nome": "Losartana potássica",
+            "dose": "50 mg",
+            "intervalo": "1x/dia",
+            "intervalo_horas": 24,
+            "duracao": "90 dias",
+            "duracao_dias": 90,
+            "observacoes": "",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": "Ibuprofeno",
+            "dose": "600 mg",
+            "intervalo": "8/8h",
+            "intervalo_horas": 8,
+            "duracao": "7 dias",
+            "duracao_dias": 7,
+            "observacoes": "após refeição",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          }
+        ],
+        "para_revisao": false
+      }
+    },
+    {
+      "id": 12,
+      "nome": "longa",
+      "arquivo": "receita_longa.png",
+      "linhas": [
+        "RECEITA MÉDICA - DADOS FICTÍCIOS",
+        "1. Metformina 850 mg - 1 cp 12/12h por 60 dias",
+        "2. Propranolol 40 mg - 1 cp 12/12h por 30 dias",
+        "3. Omeprazol 20 mg - 1 cp pela manhã",
+        "4. Cetirizina 10 mg - 1 cp à noite, se coceira",
+        "5. Sulfato ferroso 200 mg - 1 cp 1x/dia por 90 dias, com bastante água",
+        "6. Simvastatina 20 mg - 1 cp à noite por 60 dias",
+        "7. Reavaliar em 60 dias. Não tomar anti-inflamatório sem orientação."
+      ],
+      "rasuradas": [],
+      "escala": 0.8,
+      "tags": [
+        "longa",
+        "revisao",
+        "resolucao_baixa",
+        "linha_nao_medicamento"
+      ],
+      "esperado": {
+        "data": null,
+        "medicamentos": [
+          {
+            "nome": "Metformina",
+            "dose": "850 mg",
+            "intervalo": "12/12h",
+            "intervalo_horas": 12,
+            "duracao": "60 dias",
+            "duracao_dias": 60,
+            "observacoes": "",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": "Propranolol",
+            "dose": "40 mg",
+            "intervalo": "12/12h",
+            "intervalo_horas": 12,
+            "duracao": "30 dias",
+            "duracao_dias": 30,
+            "observacoes": "",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": "Omeprazol",
+            "dose": "20 mg",
+            "intervalo": "pela manhã",
+            "intervalo_horas": 24,
+            "duracao": null,
+            "duracao_dias": null,
+            "observacoes": "",
+            "para_revisao": true,
+            "motivo_revisao": "duração não consta na receita"
+          },
+          {
+            "nome": "Cetirizina",
+            "dose": "10 mg",
+            "intervalo": "à noite",
+            "intervalo_horas": 24,
+            "duracao": null,
+            "duracao_dias": null,
+            "observacoes": "se coceira",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": "Sulfato ferroso",
+            "dose": "200 mg",
+            "intervalo": "1x/dia",
+            "intervalo_horas": 24,
+            "duracao": "90 dias",
+            "duracao_dias": 90,
+            "observacoes": "com bastante água",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": "Simvastatina",
+            "dose": "20 mg",
+            "intervalo": "à noite",
+            "intervalo_horas": 24,
+            "duracao": "60 dias",
+            "duracao_dias": 60,
+            "observacoes": "",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          }
+        ],
+        "para_revisao": true
+      }
+    }
+  ]
+}

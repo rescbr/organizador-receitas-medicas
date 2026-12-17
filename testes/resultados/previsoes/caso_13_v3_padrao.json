@@ -1,0 +1,95 @@
+{
+  "caso": 13,
+  "prompt": "v3",
+  "modelo_pedido": "padrao",
+  "execucoes": [
+    {
+      "info": {
+        "modelo": "google/gemini-3.8-flash",
+        "tok_entrada": 2476,
+        "tok_saida": 313,
+        "latencia_s": 18.86722493171692,
+        "custo_usd": 0.00303075
+      },
+      "provedor": "gemini",
+      "custo_total_usd": 0.00303075,
+      "n_requisicoes": 1,
+      "erros_requisicao": [],
+      "receita": {
+        "data": "2019-02-10",
+        "medicamentos": [
+          {
+            "nome": "MUSCULARE",
+            "dose": "10 MG",
+            "intervalo": "Á NOITE",
+            "duracao": "POR ATÉ 10 DIAS",
+            "observacoes": "TOMAR 01 CP VIA ORAL - 01 CX",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": "LISADOR DIP",
+            "dose": "1 GRAMA",
+            "intervalo": "ATÉ DE 6 EM 6 HORAS",
+            "duracao": null,
+            "observacoes": "COMPRIMIDOS - 01 CARTELA - TOMAR 01 CP VIA ORAL SE DOR ATÉ MELHORA DA DOR",
+            "para_revisao": true,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": "TYLEX",
+            "dose": "30 MG",
+            "intervalo": "DE 6 EM 6 HORAS",
+            "duracao": null,
+            "observacoes": "TOMAR 01 CP VIA ORAL SE DOR FORTE INTERCALAR COM LISADOR - 01 CX",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          }
+        ],
+        "para_revisao": true
+      }
+    }
+  ],
+  "esperado": {
+    "data": "2019-02-10",
+    "medicamentos": [
+      {
+        "nome": "Musculare",
+        "dose": "10 mg",
+        "intervalo": "à noite",
+        "intervalo_horas": 24,
+        "duracao": "até 10 dias",
+        "duracao_dias": 10,
+        "observacoes": "",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      },
+      {
+        "nome": "Tylenol",
+        "dose": "750 mg",
+        "intervalo": null,
+        "intervalo_horas": null,
+        "duracao": null,
+        "duracao_dias": null,
+        "observacoes": "",
+        "para_revisao": true,
+        "motivo_revisao": "escrito à mão na margem, no lugar do item 02 (Lisador DIP 1 g) riscado à caneta; intervalo e duração não constam"
+      },
+      {
+        "nome": "Tylex",
+        "dose": "30 mg",
+        "intervalo": "6 em 6 horas",
+        "intervalo_horas": 6,
+        "duracao": null,
+        "duracao_dias": null,
+        "observacoes": "se dor forte, intercalar com Lisador",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      }
+    ],
+    "para_revisao": true
+  },
+  "nome": "real_hospital",
+  "arquivo": "receita_real_01.jpg",
+  "origem": "real"
+}

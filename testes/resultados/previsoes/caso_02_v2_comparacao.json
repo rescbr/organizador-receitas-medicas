@@ -1,0 +1,75 @@
+{
+  "caso": 2,
+  "prompt": "v2",
+  "modelo_pedido": "comparacao",
+  "execucoes": [
+    {
+      "info": {
+        "modelo": "deepseek-ai/deepseek-v4.1-flash-1017-maas",
+        "tok_entrada": 976,
+        "tok_saida": 188,
+        "latencia_s": 1.427250862121582,
+        "custo_usd": 0.0005184
+      },
+      "provedor": "gemini",
+      "custo_total_usd": 0.0005184,
+      "n_requisicoes": 1,
+      "erros_requisicao": [],
+      "receita": {
+        "data": null,
+        "medicamentos": [
+          {
+            "nome": "Amoxicilina",
+            "dose": "500 mg",
+            "intervalo": "de 8 em 8 horas",
+            "duracao": null,
+            "observacoes": "1 cápsula",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": "Dipirona",
+            "dose": "500 mg",
+            "intervalo": null,
+            "duracao": null,
+            "observacoes": "se necessário",
+            "para_revisao": true,
+            "motivo_revisao": "intervalo e duração não constam; posologia descrita apenas como \"se necessário\""
+          }
+        ],
+        "para_revisao": true
+      }
+    }
+  ],
+  "esperado": {
+    "data": null,
+    "medicamentos": [
+      {
+        "nome": "Amoxicilina",
+        "dose": "500 mg",
+        "intervalo": "8/8 horas",
+        "intervalo_horas": 8,
+        "duracao": null,
+        "duracao_dias": null,
+        "observacoes": "",
+        "para_revisao": true,
+        "motivo_revisao": "duração não consta na receita"
+      },
+      {
+        "nome": "Dipirona",
+        "dose": "500 mg",
+        "intervalo": null,
+        "intervalo_horas": null,
+        "duracao": null,
+        "duracao_dias": null,
+        "observacoes": "se necessário",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      }
+    ],
+    "para_revisao": true
+  },
+  "nome": "ambigua",
+  "arquivo": "receita_ambigua.png",
+  "origem": "sintetico"
+}

@@ -1,0 +1,392 @@
+[
+ {
+  "id": 1,
+  "pergunta": "Qual a pressão da bomba da cafeteira Aroma CA-200?",
+  "tipo": "literal",
+  "fontes": [
+   {
+    "documento": "manual_cafeteira_aroma.pdf",
+    "paginas": [
+     1
+    ]
+   },
+   {
+    "documento": "catalogo_vortina_2026.pdf",
+    "paginas": [
+     1
+    ]
+   }
+  ],
+  "figura": null,
+  "resposta": "15 bar"
+ },
+ {
+  "id": 2,
+  "pergunta": "Quanto pesa a cafeteira Aroma CA-200?",
+  "tipo": "literal",
+  "fontes": [
+   {
+    "documento": "manual_cafeteira_aroma.pdf",
+    "paginas": [
+     1
+    ]
+   },
+   {
+    "documento": "catalogo_vortina_2026.pdf",
+    "paginas": [
+     1
+    ]
+   }
+  ],
+  "figura": null,
+  "resposta": "3,4 kg"
+ },
+ {
+  "id": 3,
+  "pergunta": "Posso usar vinagre para descalcificar a cafeteira?",
+  "tipo": "literal",
+  "fontes": [
+   {
+    "documento": "manual_cafeteira_aroma.pdf",
+    "paginas": [
+     3
+    ]
+   }
+  ],
+  "figura": null,
+  "resposta": "Não: o vinagre danifica as vedações"
+ },
+ {
+  "id": 4,
+  "pergunta": "Qual é o gás refrigerante do ar-condicionado Brisa 12000?",
+  "tipo": "literal",
+  "fontes": [
+   {
+    "documento": "manual_ar_brisa.pdf",
+    "paginas": [
+     1
+    ]
+   },
+   {
+    "documento": "catalogo_vortina_2026.pdf",
+    "paginas": [
+     1
+    ]
+   }
+  ],
+  "figura": null,
+  "resposta": "R-32"
+ },
+ {
+  "id": 5,
+  "pergunta": "O que significa o código E6 no ar-condicionado?",
+  "tipo": "literal",
+  "fontes": [
+   {
+    "documento": "manual_ar_brisa.pdf",
+    "paginas": [
+     2
+    ]
+   }
+  ],
+  "figura": null,
+  "resposta": "Falta de gás refrigerante; chamar a assistência"
+ },
+ {
+  "id": 6,
+  "pergunta": "Qual a autonomia do robô Faxina R3 no modo Eco?",
+  "tipo": "literal",
+  "fontes": [
+   {
+    "documento": "manual_robo_faxina.pdf",
+    "paginas": [
+     2
+    ]
+   },
+   {
+    "documento": "catalogo_vortina_2026.pdf",
+    "paginas": [
+     1
+    ]
+   }
+  ],
+  "figura": null,
+  "resposta": "150 minutos"
+ },
+ {
+  "id": 7,
+  "pergunta": "Quanto tempo a bateria do robô leva para carregar?",
+  "tipo": "literal",
+  "fontes": [
+   {
+    "documento": "manual_robo_faxina.pdf",
+    "paginas": [
+     2
+    ]
+   }
+  ],
+  "figura": null,
+  "resposta": "Cerca de 4 horas"
+ },
+ {
+  "id": 8,
+  "pergunta": "Em quantos dias posso devolver uma compra feita pela internet?",
+  "tipo": "literal",
+  "fontes": [
+   {
+    "documento": "politica_garantia_vortina.pdf",
+    "paginas": [
+     1
+    ]
+   }
+  ],
+  "figura": null,
+  "resposta": "7 dias corridos"
+ },
+ {
+  "id": 9,
+  "pergunta": "Meu café está saindo frio e demorando; o que pode ser?",
+  "tipo": "parafrase",
+  "fontes": [
+   {
+    "documento": "manual_cafeteira_aroma.pdf",
+    "paginas": [
+     2
+    ]
+   }
+  ],
+  "figura": null,
+  "resposta": "Calcário acumulado: descalcificar"
+ },
+ {
+  "id": 10,
+  "pergunta": "Dá para colocar as peças da máquina de café na lava-louças?",
+  "tipo": "parafrase",
+  "fontes": [
+   {
+    "documento": "manual_cafeteira_aroma.pdf",
+    "paginas": [
+     2
+    ]
+   }
+  ],
+  "figura": null,
+  "resposta": "Não"
+ },
+ {
+  "id": 11,
+  "pergunta": "O split está pingando dentro do quarto, por quê?",
+  "tipo": "parafrase",
+  "fontes": [
+   {
+    "documento": "manual_ar_brisa.pdf",
+    "paginas": [
+     3
+    ]
+   }
+  ],
+  "figura": null,
+  "resposta": "Mangueira de dreno dobrada ou entupida"
+ },
+ {
+  "id": 12,
+  "pergunta": "De quanto em quanto tempo devo lavar a tela de filtro do ar?",
+  "tipo": "parafrase",
+  "fontes": [
+   {
+    "documento": "manual_ar_brisa.pdf",
+    "paginas": [
+     2
+    ]
+   }
+  ],
+  "figura": null,
+  "resposta": "A cada 15 dias em uso diário"
+ },
+ {
+  "id": 13,
+  "pergunta": "O aspirador fica rodando em círculos sem sair do lugar, o que faço?",
+  "tipo": "parafrase",
+  "fontes": [
+   {
+    "documento": "manual_robo_faxina.pdf",
+    "paginas": [
+     2
+    ]
+   }
+  ],
+  "figura": null,
+  "resposta": "Limpar os sensores de queda"
+ },
+ {
+  "id": 14,
+  "pergunta": "Posso molhar o filtro do robô para lavar?",
+  "tipo": "parafrase",
+  "fontes": [
+   {
+    "documento": "manual_robo_faxina.pdf",
+    "paginas": [
+     2
+    ]
+   }
+  ],
+  "figura": null,
+  "resposta": "Não: a umidade destrói as fibras do HEPA"
+ },
+ {
+  "id": 15,
+  "pergunta": "Quebrei a cafeteira derrubando no chão, a garantia cobre?",
+  "tipo": "parafrase",
+  "fontes": [
+   {
+    "documento": "politica_garantia_vortina.pdf",
+    "paginas": [
+     1
+    ]
+   }
+  ],
+  "figura": null,
+  "resposta": "Não: danos por queda não são cobertos"
+ },
+ {
+  "id": 16,
+  "pergunta": "Qual a garantia total do compressor do ar-condicionado?",
+  "tipo": "tabela",
+  "fontes": [
+   {
+    "documento": "politica_garantia_vortina.pdf",
+    "paginas": [
+     1
+    ]
+   }
+  ],
+  "figura": null,
+  "resposta": "10 anos"
+ },
+ {
+  "id": 17,
+  "pergunta": "Com que frequência devo trocar a escova lateral do robô?",
+  "tipo": "tabela",
+  "fontes": [
+   {
+    "documento": "manual_robo_faxina.pdf",
+    "paginas": [
+     2
+    ]
+   }
+  ],
+  "figura": null,
+  "resposta": "A cada 3 meses"
+ },
+ {
+  "id": 18,
+  "pergunta": "Água dura: de quanto em quanto tempo descalcificar?",
+  "tipo": "tabela",
+  "fontes": [
+   {
+    "documento": "manual_cafeteira_aroma.pdf",
+    "paginas": [
+     3
+    ]
+   }
+  ],
+  "figura": null,
+  "resposta": "A cada 1 mês"
+ },
+ {
+  "id": 19,
+  "pergunta": "Qual o consumo do Brisa 12000 em uso contínuo?",
+  "tipo": "tabela",
+  "fontes": [
+   {
+    "documento": "manual_ar_brisa.pdf",
+    "paginas": [
+     1
+    ]
+   },
+   {
+    "documento": "catalogo_vortina_2026.pdf",
+    "paginas": [
+     1
+    ]
+   }
+  ],
+  "figura": null,
+  "resposta": "1,05 kWh por hora"
+ },
+ {
+  "id": 20,
+  "pergunta": "A luz laranja da cafeteira está piscando. O que isso quer dizer?",
+  "tipo": "figura",
+  "fontes": [
+   {
+    "documento": "manual_cafeteira_aroma.pdf",
+    "paginas": [
+     2
+    ]
+   }
+  ],
+  "figura": "painel_cafeteira",
+  "resposta": "Hora de descalcificar"
+ },
+ {
+  "id": 21,
+  "pergunta": "A luz vermelha da cafeteira está piscando: o que fazer?",
+  "tipo": "figura",
+  "fontes": [
+   {
+    "documento": "manual_cafeteira_aroma.pdf",
+    "paginas": [
+     2
+    ]
+   }
+  ],
+  "figura": "painel_cafeteira",
+  "resposta": "Esvaziar a bandeja de gotejamento"
+ },
+ {
+  "id": 22,
+  "pergunta": "O anel do robô ficou roxo. O que ele está fazendo?",
+  "tipo": "figura",
+  "fontes": [
+   {
+    "documento": "manual_robo_faxina.pdf",
+    "paginas": [
+     1
+    ]
+   }
+  ],
+  "figura": "anel_robo",
+  "resposta": "Mapeando um cômodo novo"
+ },
+ {
+  "id": 23,
+  "pergunta": "Qual botão do controle ativa o modo noturno silencioso?",
+  "tipo": "figura",
+  "fontes": [
+   {
+    "documento": "manual_ar_brisa.pdf",
+    "paginas": [
+     1
+    ]
+   }
+  ],
+  "figura": "controle_ar",
+  "resposta": "O botão SONO (com a lua)"
+ },
+ {
+  "id": 24,
+  "pergunta": "Quantos kWh por mês o ar gasta ajustado em 24 graus?",
+  "tipo": "figura",
+  "fontes": [
+   {
+    "documento": "manual_ar_brisa.pdf",
+    "paginas": [
+     2
+    ]
+   }
+  ],
+  "figura": "consumo_ar",
+  "resposta": "36 kWh por mês"
+ }
+]

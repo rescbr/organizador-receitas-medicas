@@ -1,0 +1,75 @@
+{
+  "caso": 9,
+  "prompt": "v3",
+  "modelo_pedido": "comparacao",
+  "execucoes": [
+    {
+      "info": {
+        "modelo": "deepseek-ai/deepseek-v4.1-flash-1017-maas",
+        "tok_entrada": 1057,
+        "tok_saida": 182,
+        "latencia_s": 1.427260160446167,
+        "custo_usd": 0.0005355
+      },
+      "provedor": "gemini",
+      "custo_total_usd": 0.0005355,
+      "n_requisicoes": 1,
+      "erros_requisicao": [],
+      "receita": {
+        "data": "2026-05-10",
+        "medicamentos": [
+          {
+            "nome": "Claritromicina",
+            "dose": "500 mg",
+            "intervalo": "12/12 horas",
+            "duracao": "por 10 dias",
+            "observacoes": "1 comprimido",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          },
+          {
+            "nome": "Dipirona",
+            "dose": "500 mg",
+            "intervalo": null,
+            "duracao": null,
+            "observacoes": "1 comprimido se dor",
+            "para_revisao": false,
+            "motivo_revisao": ""
+          }
+        ],
+        "para_revisao": false
+      }
+    }
+  ],
+  "esperado": {
+    "data": "2026-05-10",
+    "medicamentos": [
+      {
+        "nome": "Claritromicina",
+        "dose": "500 mg",
+        "intervalo": "12/12 horas",
+        "intervalo_horas": 12,
+        "duracao": "10 dias",
+        "duracao_dias": 10,
+        "observacoes": "",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      },
+      {
+        "nome": "Dipirona",
+        "dose": "500 mg",
+        "intervalo": null,
+        "intervalo_horas": null,
+        "duracao": null,
+        "duracao_dias": null,
+        "observacoes": "se dor",
+        "para_revisao": false,
+        "motivo_revisao": ""
+      }
+    ],
+    "para_revisao": false
+  },
+  "nome": "com_data",
+  "arquivo": "receita_com_data.png",
+  "origem": "sintetico"
+}
